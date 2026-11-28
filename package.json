@@ -1,25 +1,12 @@
 {
-  "name": "week_14_html",
+  "name": "cv-leht",
   "version": "1.0.0",
-  "description": "",
-  "main": "app.js",
+  "description": "Minu CV veebileht",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/hendrikpuuraid-hub/week_13_html.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/hendrikpuuraid-hub/week_13_html/issues"
-  },
-  "homepage": "https://github.com/hendrikpuuraid-hub/week_13_html#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^4.21.2"
   }
 }
